@@ -69,7 +69,7 @@ This changes the grammatical case of myElement to the locative --- soon, once we
 
 Here is a list of features that are useful to morphology and their possible settings:
 
-| First Header  | Second Header | First Header  |
+| Feature  | Applies To | Feature Values |
 | ------------- | ------------- | ------------- |
 | InternalFeature.CASE | Nouns/Adjectives/Pronouns/P-Pronouns | DiscourseFunction.SUBJECT/.OBJECT/.INDIRECT_OBJECT/.GENITIVE/.LOCATIVE/.INSTRUMENTAL/.VOCATIVE |
 | Feature.TENSE | Verbs | Tense.FUTURE/.PAST/.PRESENT |
